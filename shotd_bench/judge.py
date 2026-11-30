@@ -3,8 +3,8 @@ from typing import Any, Dict, List
 
 from litellm import completion
 
-from shotd_bench.types import ElementVerdict, JudgeResult, Task
-from shotd_bench.user import image_parts
+from capture_bench.types import ElementVerdict, JudgeResult, Task
+from capture_bench.user import image_parts
 
 SYSTEM_PROMPT = """You are an expert photography judge grading a photography plan written by a consultant for a user who will take the photo with a phone.
 

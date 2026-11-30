@@ -4,10 +4,10 @@ from typing import Any, Dict, List, Optional
 
 from litellm import completion
 
-from shotd_bench.judge import judge_plan
-from shotd_bench.tools import SUBMIT_PLAN, SUBMIT_PLAN_TOOL
-from shotd_bench.types import ElementVerdict, JudgeResult, Task
-from shotd_bench.user import UserSimulator, image_parts
+from capture_bench.judge import judge_plan
+from capture_bench.tools import SUBMIT_PLAN, SUBMIT_PLAN_TOOL
+from capture_bench.types import ElementVerdict, JudgeResult, Task
+from capture_bench.user import UserSimulator, image_parts
 
 with open(os.path.join(os.path.dirname(__file__), "policy.md")) as f:
     POLICY = f.read()

@@ -1,4 +1,4 @@
-# shotd-bench
+# capture-bench
 
 A benchmark for photography guidance agents. The agent acts as a professional photography consultant and helps a simulated user plan how to take a specific photo with their phone. It works from the user's request, a reference photo of the result they want, and a photo of where the user is now.
 
@@ -13,7 +13,7 @@ The tasks come from [shotdirector-benchmark](https://github.com/felbalart/shotdi
 ## Setup
 
 ```bash
-git clone https://github.com/felbalart/shotd-bench && cd shotd-bench
+git clone https://github.com/qasimza/capture-bench && cd capture-bench
 pip install -r requirements.txt
 ```
 
@@ -45,7 +45,7 @@ The terminal shows each task's judge verdicts. The results file holds each task'
 
 ## Tasks
 
-Each subfolder of [`tasks_media/`](tasks_media) is one task, and [`shotd_bench/tasks.py`](shotd_bench/tasks.py) loads them all, sorted by folder name. A task folder contains:
+Each subfolder of [`tasks_media/`](tasks_media) is one task, and [`capture_bench/tasks.py`](capture_bench/tasks.py) loads them all, sorted by folder name. A task folder contains:
 
 - `ground_truth*.json`: the target constraints of the reference photo (goal, framing, arrangement, camera, lighting, environment, and each subject's position, pose and expression). Each constraint has a `value` and a `status`.
 - `initial.*`: the photo the user just took of their scene.
@@ -67,13 +67,13 @@ Local images are sent to the models inline as base64, so each one must be under 
 | File | Contents |
 | --- | --- |
 | [`run.py`](run.py) | Command line interface, parallel runs and metrics |
-| [`shotd_bench/rollout.py`](shotd_bench/rollout.py) | The agent loop for one task |
-| [`shotd_bench/user.py`](shotd_bench/user.py) | The LLM user simulator |
-| [`shotd_bench/judge.py`](shotd_bench/judge.py) | The LLM judge |
-| [`shotd_bench/tools.py`](shotd_bench/tools.py) | The `submit_photography_plan` tool schema |
-| [`shotd_bench/policy.md`](shotd_bench/policy.md) | The agent's system prompt |
-| [`shotd_bench/tasks.py`](shotd_bench/tasks.py) | Loads tasks from `tasks_media/` |
-| [`shotd_bench/types.py`](shotd_bench/types.py) | Task and result types |
+| [`capture_bench/rollout.py`](capture_bench/rollout.py) | The agent loop for one task |
+| [`capture_bench/user.py`](capture_bench/user.py) | The LLM user simulator |
+| [`capture_bench/judge.py`](capture_bench/judge.py) | The LLM judge |
+| [`capture_bench/tools.py`](capture_bench/tools.py) | The `submit_photography_plan` tool schema |
+| [`capture_bench/policy.md`](capture_bench/policy.md) | The agent's system prompt |
+| [`capture_bench/tasks.py`](capture_bench/tasks.py) | Loads tasks from `tasks_media/` |
+| [`capture_bench/types.py`](capture_bench/types.py) | Task and result types |
 
 ## License
 

@@ -6,7 +6,7 @@ import json
 import os
 from typing import Any, Dict, List, Optional
 
-from shotd_bench.types import Task
+from capture_bench.types import Task
 
 TASKS_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "tasks_media")
 

@@ -11,9 +11,9 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-from shotd_bench.rollout import run_rollout
-from shotd_bench.tasks import TASKS
-from shotd_bench.types import RunResult
+from capture_bench.rollout import run_rollout
+from capture_bench.tasks import TASKS
+from capture_bench.types import RunResult
 
 
 def parse_args() -> argparse.Namespace:
