@@ -2,7 +2,7 @@
 
 A benchmark for photography guidance agents. The agent acts as a professional photography consultant and helps a simulated user plan how to take a specific photo with their phone. It works from the user's request, a reference photo of the result they want, and a photo of where the user is now.
 
-The tasks come from [shotdirector-benchmark](https://github.com/felbalart/shotdirector-benchmark). The conversation loop is adapted from [τ-bench](https://github.com/sierra-research/tau-bench).
+The tasks come from [capture-bench](https://github.com/qasimza/capture-bench). The conversation loop is adapted from [τ-bench](https://github.com/sierra-research/tau-bench).
 
 ## How it works
 
