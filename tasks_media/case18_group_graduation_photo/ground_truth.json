@@ -1,0 +1,165 @@
+{
+  "task_id": "18",
+  "constraints": {
+    "goal": {
+      "value": "Capture a playful vertical graduation group portrait of four graduates in black academic gowns with bright blue stoles, arranged in a single centered front-to-back formation at progressively lower heights toward the camera. Keep all four faces separately visible and facing the camera, with the two women in front framing their cheeks with their hands and the two men behind them. Use a softly blurred blossom-lined campus street as the background.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "half_body",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": "staggered",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "camera": {
+      "value": {
+        "height": "eye_level",
+        "distance": "medium",
+        "angle": "front",
+        "orientation": "portrait"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "soft",
+        "direction": "any"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "outdoor campus street lined with flowering trees",
+        "key_background_elements": [
+          "pink flowering trees on both sides",
+          "softly blurred road receding behind the group",
+          "distant campus buildings",
+          "muted pavement and crossing markings"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {
+          "value": {
+            "x": 0.51,
+            "y": 0.28
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Rear graduate in black gown and blue stole, upright and tallest in the composition, centered behind the others.",
+            "arms": "Both hands rest gently on the shoulders of the graduate immediately in front.",
+            "legs": "Lower body obscured; maintain a stable independent stance."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Gentle closed-mouth smile; round eyeglasses.",
+            "gaze_direction": "Looking toward the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_2",
+        "position": {
+          "value": {
+            "x": 0.51,
+            "y": 0.42
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Second graduate from the rear, in black gown and blue stole, positioned centrally with head below the rear graduate.",
+            "arms": "Arms lowered toward the shoulders of the next graduate; hands relaxed where visible.",
+            "legs": "Lower body obscured; use a stable lowered posture as necessary."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Subtle relaxed smile.",
+            "gaze_direction": "Looking toward the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_3",
+        "position": {
+          "value": {
+            "x": 0.51,
+            "y": 0.59
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Third graduate from the rear, wearing black gown and blue stole, with yellow novelty glasses on top of the head; positioned lower than the second graduate.",
+            "arms": "Both elbows bent and palms open beside the cheeks, fingers pointing upward.",
+            "legs": "Lower body obscured; maintain a stable lowered posture."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Bright natural smile.",
+            "gaze_direction": "Looking toward the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_4",
+        "position": {
+          "value": {
+            "x": 0.51,
+            "y": 0.77
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Front graduate, lowest in the formation, wearing a black gown and blue stole with light-colored hair and tinted glasses.",
+            "arms": "Both palms lightly cup the cheeks, elbows bent and held close together in front.",
+            "legs": "Lower body cropped; use a stable low posture without supporting another person’s weight."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Broad cheerful smile.",
+            "gaze_direction": "Looking toward the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

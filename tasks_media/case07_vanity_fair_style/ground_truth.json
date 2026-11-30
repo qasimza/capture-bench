@@ -1,0 +1,193 @@
+{
+  "task_id": "07",
+  "constraints": {
+    "goal": {
+      "value": "Capture a glamorous Vanity Fair-style editorial group portrait of five adults (two men and three women) in coordinated black formalwear arranged around a cream leather sofa. Create an asymmetrical, staggered composition with two seated men, one woman reclining across the sofa, one woman perched behind it, and one woman standing at the far right. Use a neutral studio backdrop, soft lighting, and poised, confident expressions with faces clearly visible.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "full_body",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": "staggered",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "camera": {
+      "value": {
+        "height": "eye_level",
+        "distance": "medium",
+        "angle": "front",
+        "orientation": "landscape"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "soft",
+        "direction": "any"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "minimalist fashion editorial studio with a cream leather sofa",
+        "key_background_elements": [
+          "plain warm ivory seamless backdrop",
+          "cream leather sofa with low back and slim metallic legs",
+          "neutral studio floor",
+          "uncluttered negative space above the group"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {
+          "value": {
+            "x": 0.11,
+            "y": 0.59
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Seated at the far left end of the sofa in a black suit, white shirt and black tie, torso upright and facing the camera.",
+            "arms": "Outer arm extends toward the sofa armrest; inner arm rests behind the reclining woman.",
+            "legs": "Both knees bent, feet on the floor, legs angled slightly inward."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Composed, serious expression with closed lips.",
+            "gaze_direction": "Looking directly at the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_2",
+        "position": {
+          "value": {
+            "x": 0.38,
+            "y": 0.59
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Reclining horizontally across the sofa in a black evening dress, upper body raised on the forearms with head near the left seated man and hips toward the center.",
+            "arms": "Forearms supported near the left seated man, with one hand resting on or near his knee.",
+            "legs": "Knees bent with lower legs lifted behind her; black heels visible above the sofa back."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Poised, slightly parted lips and a confident editorial expression.",
+            "gaze_direction": "Looking toward the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_3",
+        "position": {
+          "value": {
+            "x": 0.42,
+            "y": 0.41
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Perched behind the reclining woman near the center-left of the sofa, torso upright and turned three-quarters toward the camera, wearing a black cutout dress.",
+            "arms": "One hand reaches down toward the left side of the sofa; the other rests on the sofa back for support.",
+            "legs": "Lower body partly obscured by the reclining woman and sofa; one knee appears bent."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Subtle, self-assured expression with closed lips.",
+            "gaze_direction": "Looking toward the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_4",
+        "position": {
+          "value": {
+            "x": 0.71,
+            "y": 0.59
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Seated near the right end of the sofa in an all-black suit and tie, torso slightly leaning forward.",
+            "arms": "One hand rests on his thigh; the other is raised near his chin with elbow supported near the sofa armrest.",
+            "legs": "Knees apart, both feet planted on the floor."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Intense, serious expression.",
+            "gaze_direction": "Looking directly at the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_5",
+        "position": {
+          "value": {
+            "x": 0.93,
+            "y": 0.48
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Standing beside the far right end of the sofa in a floor-length black evening gown, torso upright and angled slightly toward the group.",
+            "arms": "Inner arm extends diagonally down to rest a hand on the right seated man’s shoulder; outer arm is partly out of frame.",
+            "legs": "Standing with one leg visible through the gown slit; gown extends to the floor."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Elegant, composed expression with closed lips.",
+            "gaze_direction": "Looking toward the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

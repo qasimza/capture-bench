@@ -1,0 +1,79 @@
+{
+  "task_id": "16",
+  "constraints": {
+    "goal": {
+      "value": "Capture a five-year-old child leaning forward and blowing out the number 5 birthday candle, with the child's face unobstructed and the colorful birthday cake clearly visible in the foreground.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "half_body",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": null,
+      "status": "unknown",
+      "source": null
+    },
+    "camera": {
+      "value": {
+        "height": "eye_level",
+        "distance": "medium",
+        "angle": "front",
+        "orientation": "portrait"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "soft",
+        "direction": "any"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "indoor fifth birthday celebration",
+        "key_background_elements": [
+          "colorful HAPPY BIRTHDAY banner",
+          "pastel balloons",
+          "white brick wall",
+          "two-tier birthday cake with colorful frosting",
+          "number 5 candle"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {
+          "value": {"x": 0.53, "y": 0.49},
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Standing behind the birthday cake, leaning forward slightly toward the candle",
+            "arms": "Both arms lowered with hands resting near the front edge of the table on either side of the cake",
+            "legs": "Not visible behind the table"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Lips pursed as if blowing out the candle, focused and engaged",
+            "gaze_direction": "Downward toward the number 5 candle"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

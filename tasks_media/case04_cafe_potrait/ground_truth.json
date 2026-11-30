@@ -1,0 +1,45 @@
+{
+  "task_id": "04",
+  "constraints": {
+    "goal": {
+      "value": "Capture a cozy candid cafe-window portrait of one woman seated at a small round table, holding a coffee cup while resting her cheek on her other hand and gazing thoughtfully out the window. Keep her face unobstructed, the open notebook and coffee visible, and the softly blurred city street beyond the window in the composition.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {"value": "half_body", "status": "inferred", "source": "reference_image"},
+    "arrangement": {"value": null, "status": "unknown", "source": null},
+    "camera": {
+      "value": {"height": "eye_level", "distance": "medium", "angle": "three_quarter", "orientation": "portrait"},
+      "status": "inferred", "source": "reference_image"
+    },
+    "lighting": {
+      "value": {"quality": "soft", "direction": "front_right"},
+      "status": "inferred", "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "Cozy cafe interior beside a large street-facing window during daytime",
+        "key_background_elements": ["large cafe window", "small round wooden table", "coffee cup", "open notebook", "blurred city street", "cyclist outside window", "cafe seating"]
+      },
+      "status": "inferred", "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {"value": {"x": 0.42, "y": 0.61}, "status": "inferred", "source": "reference_image"},
+        "pose": {
+          "value": {
+            "body": "Seated at a cafe table near the window, torso angled slightly toward the window and leaning comfortably toward the table.",
+            "arms": "One hand holds a coffee cup near chest level; the other elbow rests on the table with the hand gently supporting the cheek.",
+            "legs": "Seated legs relaxed below the table, partially visible in the lower frame."
+          },
+          "status": "inferred", "source": "reference_image"
+        },
+        "expression": {
+          "value": {"facial_expression": "Relaxed, thoughtful expression with a faint closed-mouth smile.", "gaze_direction": "Looking toward the street through the window, away from the camera."},
+          "status": "inferred", "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

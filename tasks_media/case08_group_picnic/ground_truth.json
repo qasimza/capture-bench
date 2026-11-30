@@ -1,0 +1,77 @@
+{
+  "task_id": "08",
+  "constraints": {
+    "goal": {
+      "value": "Capture an overhead group picnic portrait of four people lying close together on a red-and-white checkered blanket, with their heads clustered toward the center, relaxed smiling expressions, and a picnic basket of fruit clearly visible on the left. Keep all four faces visible and preserve the playful, intimate picnic composition.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "half_body",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": "cluster",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "camera": {
+      "value": {
+        "height": "above",
+        "distance": "medium",
+        "angle": "front",
+        "orientation": "landscape"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "soft",
+        "direction": "any"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "Outdoor picnic on grass, photographed from directly above",
+        "key_background_elements": [
+          "red-and-white gingham picnic blanket",
+          "wicker picnic basket on the left",
+          "apples and bowl of strawberries in basket",
+          "grass visible along blanket edges"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {"value": {"x": 0.31, "y": 0.25}, "status": "inferred", "source": "reference_image"},
+        "pose": {"value": {"body": "Lying on back diagonally from the left edge, head near the group center", "arms": "Hands resting together on the abdomen", "legs": "Outside the frame"}, "status": "inferred", "source": "reference_image"},
+        "expression": {"value": {"facial_expression": "Relaxed smile with eyes closed", "gaze_direction": "Eyes closed, face oriented upward toward camera"}, "status": "inferred", "source": "reference_image"}
+      },
+      {
+        "id": "subject_2",
+        "position": {"value": {"x": 0.72, "y": 0.15}, "status": "inferred", "source": "reference_image"},
+        "pose": {"value": {"body": "Lying on back with head near the other subjects, torso extending out of the top edge", "arms": "Mostly outside the frame", "legs": "Outside the frame"}, "status": "inferred", "source": "reference_image"},
+        "expression": {"value": {"facial_expression": "Gentle smile with eyes closed", "gaze_direction": "Eyes closed, face oriented upward toward camera"}, "status": "inferred", "source": "reference_image"}
+      },
+      {
+        "id": "subject_3",
+        "position": {"value": {"x": 0.66, "y": 0.55}, "status": "inferred", "source": "reference_image"},
+        "pose": {"value": {"body": "Lying on back with head toward group center and torso extending toward bottom of image", "arms": "Outside or partially outside the frame", "legs": "Outside the frame"}, "status": "inferred", "source": "reference_image"},
+        "expression": {"value": {"facial_expression": "Broad cheerful smile with eyes slightly open", "gaze_direction": "Upward toward overhead camera"}, "status": "inferred", "source": "reference_image"}
+      },
+      {
+        "id": "subject_4",
+        "position": {"value": {"x": 0.88, "y": 0.41}, "status": "inferred", "source": "reference_image"},
+        "pose": {"value": {"body": "Lying on back along right edge, head angled inward toward group center", "arms": "Outside the frame", "legs": "Outside the frame"}, "status": "inferred", "source": "reference_image"},
+        "expression": {"value": {"facial_expression": "Happy open smile with eyes closed", "gaze_direction": "Eyes closed, face oriented upward toward camera"}, "status": "inferred", "source": "reference_image"}
+      }
+    ]
+  }
+}

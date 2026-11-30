@@ -1,0 +1,108 @@
+{
+  "task_id": "12",
+  "constraints": {
+    "goal": {
+      "value": "Capture a tender, high-key mother-and-infant portrait in vertical framing, with the mother on the left cradling the baby on the right at face height and gently touching noses. Show both faces clearly in opposing side profiles, the mother’s supporting hands and arms, and soft white clothing against a bright, uncluttered background. Preserve natural expressions and safe head, neck and body support for the infant.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "half_body",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": "cluster",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "camera": {
+      "value": {
+        "height": "eye_level",
+        "distance": "close",
+        "angle": "side",
+        "orientation": "portrait"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "soft",
+        "direction": "back"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "bright minimal indoor setting with diffuse window-like backlighting",
+        "key_background_elements": [
+          "nearly white luminous background",
+          "subtle pale indoor detail at lower right",
+          "minimal visual distractions"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {
+          "value": {
+            "x": 0.37,
+            "y": 0.55
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Mother on the left, upper body turned toward the infant on the right, leaning her face gently forward until their noses touch; wearing a white long-sleeved top.",
+            "arms": "One hand cups the back of the infant’s head and neck; the other arm supports the infant’s torso and lower body securely, keeping both faces unobstructed.",
+            "legs": "Outside the frame; no specific leg pose required."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Gentle closed-mouth smile with relaxed facial muscles and lowered or closed eyes.",
+            "gaze_direction": "Toward the infant, not the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_2",
+        "position": {
+          "value": {
+            "x": 0.62,
+            "y": 0.57
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Infant on the right, cradled close to the mother with head raised to her face and body reclining slightly in her arms; wearing a pale long-sleeved outfit.",
+            "arms": "Arms naturally bent near the chest; hands relaxed, without covering either face.",
+            "legs": "Naturally bent and resting against the mother’s supporting arm; lower legs need not be visible."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Calm, relaxed face with eyes closed or nearly closed.",
+            "gaze_direction": "Face turned toward the mother, not the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

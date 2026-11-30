@@ -1,0 +1,42 @@
+{
+  "task_id": "02",
+  "constraints": {
+    "goal": {
+      "value": "Capture a centered, full-body front-view yoga tree pose (Vrksasana): the subject balances on one leg with the opposite foot resting against the inner standing leg, arms extended overhead with palms together, and a calm forward gaze. Keep both raised hands and the standing foot fully visible against a clean studio wall, with the yoga mat in frame.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {"value": "full_body", "status": "inferred", "source": "reference_image"},
+    "arrangement": {"value": null, "status": "unknown", "source": null},
+    "camera": {
+      "value": {"height": "eye_level", "distance": "medium", "angle": "front", "orientation": "landscape"},
+      "status": "inferred", "source": "reference_image"
+    },
+    "lighting": {
+      "value": {"quality": "soft", "direction": "front"},
+      "status": "inferred", "source": "reference_image"
+    },
+    "environment": {
+      "value": {"setting": "minimal indoor yoga studio", "key_background_elements": ["plain off-white textured wall", "wooden floor", "dark yoga mat"]},
+      "status": "inferred", "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {"value": {"x": 0.51, "y": 0.505}, "status": "inferred", "source": "reference_image"},
+        "pose": {
+          "value": {
+            "body": "Upright torso facing the camera, balanced on one leg in yoga tree pose.",
+            "arms": "Both arms extended upward, palms pressed together above the head.",
+            "legs": "One leg straight and weight-bearing; the other knee bent outward with its foot pressed against the inner standing leg, above the ankle."
+          },
+          "status": "inferred", "source": "reference_image"
+        },
+        "expression": {
+          "value": {"facial_expression": "calm, neutral and focused", "gaze_direction": "forward toward the camera"},
+          "status": "inferred", "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

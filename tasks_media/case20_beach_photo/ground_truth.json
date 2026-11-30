@@ -1,0 +1,83 @@
+{
+  "task_id": "20",
+  "constraints": {
+    "goal": {
+      "value": "Capture a relaxed full-body tropical beach vacation portrait of one adult woman in a white one-piece swimsuit and wide-brim straw hat, naturally posing beside a diagonally leaning palm tree. Keep her entire body and feet visible, with turquoise sea, pale sand, and the palm tree prominently framed; she lightly touches the hat brim and looks downward.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "full_body",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": null,
+      "status": "unknown",
+      "source": null
+    },
+    "camera": {
+      "value": {
+        "height": "eye_level",
+        "distance": "medium",
+        "angle": "three_quarter",
+        "orientation": "portrait"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "soft",
+        "direction": "any"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "sunny tropical beach with a leaning palm tree",
+        "key_background_elements": [
+          "large palm tree trunk slanting diagonally upward from the lower left toward the upper right",
+          "palm fronds in the upper right",
+          "turquoise ocean and visible horizon",
+          "pale sandy beach",
+          "bright blue sky with scattered clouds",
+          "distant overwater bungalow at far left"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {
+          "value": {
+            "x": 0.372,
+            "y": 0.661
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Standing barefoot on sand beside and lightly leaning against the slanted palm tree, torso angled three-quarters to the camera, shoulders relaxed, wearing a white one-piece swimsuit and wide-brim straw hat.",
+            "arms": "One arm reaches down and back to rest the hand on the slanted palm trunk; the other arm is bent with fingers lightly touching the hat brim near the face.",
+            "legs": "Both legs fully visible; weight shifted to one leg, with the other knee softly bent and feet placed close together on the sand."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Relaxed, serene expression with lips gently closed; eyes partially shaded by the hat.",
+            "gaze_direction": "Looking downward toward the hat brim and sand rather than directly at the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

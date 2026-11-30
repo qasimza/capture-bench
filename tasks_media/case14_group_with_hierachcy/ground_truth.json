@@ -1,0 +1,164 @@
+{
+  "task_id": "14",
+  "constraints": {
+    "goal": {
+      "value": "Create a professional four-person research laboratory group portrait with one person seated at the front center and three standing around and behind, all faces visible and looking toward the camera; retain recognizable laboratory surroundings.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "half_body",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": "cluster",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "camera": {
+      "value": {
+        "height": "eye_level",
+        "distance": "medium",
+        "angle": "front",
+        "orientation": "landscape"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "soft",
+        "direction": "front"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "indoor scientific research laboratory",
+        "key_background_elements": [
+          "laboratory benches on both sides",
+          "shelves with reagent bottles and supplies",
+          "laboratory equipment and containers"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {
+          "value": {
+            "x": 0.242,
+            "y": 0.523
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Standing on the left, shoulders squared toward camera; hands clasped in front; wearing a lab coat.",
+            "arms": "hands clasped in front",
+            "legs": "Standing; lower legs partly cropped"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Subtle closed-mouth smile",
+            "gaze_direction": "toward camera"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_2",
+        "position": {
+          "value": {
+            "x": 0.444,
+            "y": 0.586
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Seated in the front center on a stool, hands clasped in lap; wearing a lab coat.",
+            "arms": "wearing a lab coat.",
+            "legs": "Seated with legs visible"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Neutral, composed expression",
+            "gaze_direction": "toward camera"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_3",
+        "position": {
+          "value": {
+            "x": 0.579,
+            "y": 0.526
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Standing behind and slightly right of seated subject, facing camera; arms relaxed, partly obscured; wearing a lab coat.",
+            "arms": "arms relaxed, partly obscured",
+            "legs": "Standing; lower legs partly cropped"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Neutral expression",
+            "gaze_direction": "toward camera"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_4",
+        "position": {
+          "value": {
+            "x": 0.704,
+            "y": 0.538
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Standing at right, facing camera; hands clasped in front; wearing a lab coat.",
+            "arms": "hands clasped in front",
+            "legs": "Standing; lower legs partly cropped"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Subtle closed-mouth smile",
+            "gaze_direction": "toward camera"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

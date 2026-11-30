@@ -1,0 +1,79 @@
+{
+  "task_id": "15",
+  "constraints": {
+    "goal": {
+      "value": "Create a tranquil vertical sunset silhouette portrait of one person seated on shoreline rocks, facing away toward the sea. Keep the person and rocks almost completely black while preserving the vivid orange-red sky, bright sun above the horizon, and a clear golden reflection stretching across the water. Place the sun toward the upper-left and the seated subject in the lower-right, with both distinct and unobstructed.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "half_body",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": null,
+      "status": "unknown",
+      "source": null
+    },
+    "camera": {
+      "value": {
+        "height": "eye_level",
+        "distance": "far",
+        "angle": "front",
+        "orientation": "portrait"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "hard",
+        "direction": "back"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "Rocky shoreline at sunset, overlooking calm open water",
+        "key_background_elements": [
+          "large bright sun in the upper-left sky",
+          "orange-red sunset sky",
+          "flat sea horizon",
+          "golden vertical reflection of the sun on the water",
+          "dark shoreline rocks in the foreground"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {
+          "value": {"x": 0.7, "y": 0.6},
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Seated on a foreground rock in the lower-right portion of the image, with the back toward the camera and the upper body slightly hunched toward the sea; silhouette profile only.",
+            "arms": "Arms bent and held close to the torso, mostly indistinguishable within the dark silhouette.",
+            "legs": "Seated legs obscured by the rocks and darkness; exact leg placement is not visible."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Not visible because the subject faces away and is silhouetted.",
+            "gaze_direction": "Facing out toward the sea and sunset, away from the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

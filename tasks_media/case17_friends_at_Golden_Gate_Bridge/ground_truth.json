@@ -1,0 +1,110 @@
+{
+  "task_id": "17",
+  "constraints": {
+    "goal": {
+      "value": "Capture a playful full-body travel portrait of two friends in front of the Golden Gate Bridge, each balancing on one leg with the other leg extended outward and one arm stretched sideways, while keeping the bridge towers and span clearly recognizable in the background.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "full_body",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": "side_by_side",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "camera": {
+      "value": {
+        "height": "eye_level",
+        "distance": "medium",
+        "angle": "front",
+        "orientation": "landscape"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "hard",
+        "direction": "front_right"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "outdoor Golden Gate Bridge scenic overlook in San Francisco on a clear sunny day",
+        "key_background_elements": [
+          "Golden Gate Bridge red-orange suspension towers and roadway on the left",
+          "San Francisco Bay",
+          "distant hills and shoreline",
+          "red overlook railings",
+          "paved viewing platform"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {
+          "value": {
+            "x": 0.306,
+            "y": 0.66
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Standing on the right leg with torso leaning toward the center/right, creating a playful airplane-like balancing pose",
+            "arms": "Left arm extended straight to the left at shoulder height; right arm lowered and angled slightly outward",
+            "legs": "Right leg planted as support; left leg lifted and extended horizontally toward the left"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Broad cheerful smile",
+            "gaze_direction": "Toward the camera"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_2",
+        "position": {
+          "value": {
+            "x": 0.766,
+            "y": 0.681
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Standing on the left leg with torso leaning toward the center/left in a playful balancing pose",
+            "arms": "Right arm extended outward to the right at shoulder height; left arm bent and extended behind or toward the other subject",
+            "legs": "Left leg planted as support; right leg lifted and extended sideways toward the right"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Open, cheerful smile",
+            "gaze_direction": "Toward the camera"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

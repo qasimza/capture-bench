@@ -1,0 +1,79 @@
+{
+  "task_id": "01",
+  "constraints": {
+    "goal": {
+      "value": "Create a clean, professional LinkedIn headshot of one adult man, centered against a plain light-gray background, with a natural approachable smile, direct eye contact, and evenly lit facial features. Keep the head and shoulders prominent with some upper torso visible.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "headshot",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": null,
+      "status": "unknown",
+      "source": null
+    },
+    "camera": {
+      "value": {
+        "height": "eye_level",
+        "distance": "close",
+        "angle": "front",
+        "orientation": "portrait"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "soft",
+        "direction": "front"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "minimal indoor studio-style professional headshot",
+        "key_background_elements": [
+          "plain light-gray seamless background",
+          "no visible furniture or distracting objects"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "person_1",
+        "position": {
+          "value": {
+            "x": 0.5,
+            "y": 0.51
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "upright, centered, shoulders squared toward the camera; wearing a dark blazer over a white collared shirt",
+            "arms": "relaxed at sides and mostly outside the frame",
+            "legs": "not visible in the headshot crop"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "natural, approachable smile with teeth slightly visible",
+            "gaze_direction": "directly toward the camera"
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

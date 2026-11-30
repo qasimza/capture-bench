@@ -1,0 +1,82 @@
+{
+  "task_id": "19",
+  "constraints": {
+    "goal": {
+      "value": "Capture a cinematic full-body solo portrait on a rainy city street at night: the subject walks across a wet crosswalk holding a transparent umbrella, with her face clearly visible, the umbrella framing rather than obscuring her face, and colorful neon signs and reflections prominent in the background.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "full_body",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": null,
+      "status": "unknown",
+      "source": null
+    },
+    "camera": {
+      "value": {
+        "height": "eye_level",
+        "distance": "medium",
+        "angle": "front",
+        "orientation": "portrait"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "soft",
+        "direction": "any"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "rainy urban street at night",
+        "key_background_elements": [
+          "colorful vertical neon signs on both sides of the street",
+          "wet road reflecting red, pink and blue neon lights",
+          "painted pedestrian crosswalk",
+          "distant city lights and buildings",
+          "rain visible on transparent umbrella"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {
+          "value": {
+            "x": 0.506,
+            "y": 0.528
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Standing in a walking stride on the crosswalk, torso slightly turned while face looks toward the camera; wearing a long trench coat and boots and holding a transparent umbrella overhead.",
+            "arms": "One arm bent, holding the umbrella handle near the chest; other arm lowered naturally by the side.",
+            "legs": "Legs apart in a mid-step walking pose, with one foot forward and both boots fully visible."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Calm, composed, neutral expression with relaxed lips.",
+            "gaze_direction": "Looking toward the camera."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      }
+    ]
+  }
+}

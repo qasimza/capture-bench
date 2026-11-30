@@ -1,0 +1,165 @@
+{
+  "task_id": "13",
+  "constraints": {
+    "goal": {
+      "value": "Capture a playful, colorful outdoor group portrait of four friends arranged side by side on a tree-lined paved road, wearing novelty sunglasses, colorful T-shirts and jeans. All four face the camera in a synchronized wide-legged squat with both open palms framing their cheeks, elbows bent and deliberately serious expressions. Include floating soap bubbles, keep every face and hand gesture visible, and use a wide horizontal composition showing heads, torsos and bent knees with feet outside the frame.",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "framing": {
+      "value": "half_body",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "arrangement": {
+      "value": "side_by_side",
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "camera": {
+      "value": {
+        "height": "eye_level",
+        "distance": "medium",
+        "angle": "front",
+        "orientation": "landscape"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "lighting": {
+      "value": {
+        "quality": "soft",
+        "direction": "any"
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "environment": {
+      "value": {
+        "setting": "tree-lined outdoor paved road in daylight with floating soap bubbles",
+        "key_background_elements": [
+          "dense green leafy trees behind the group",
+          "gray paved road with a yellow center marking receding into the background",
+          "low stone wall and roadside greenery",
+          "scattered translucent soap bubbles at different heights"
+        ]
+      },
+      "status": "inferred",
+      "source": "reference_image"
+    },
+    "subjects": [
+      {
+        "id": "subject_1",
+        "position": {
+          "value": {
+            "x": 0.09,
+            "y": 0.55
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Man at far left in a burgundy T-shirt, blue jeans, backward white cap and white-framed orange-tinted sunglasses. Torso upright and facing the camera in a shallow squat.",
+            "arms": "Both elbows bent, palms open and cupped upward beside the jaw; outer hand partly cropped at the left edge.",
+            "legs": "Wide stance with both knees bent outward; outer leg partly cropped."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Calm, deliberately serious expression with closed lips.",
+            "gaze_direction": "Head and gaze directed toward the camera; eyes partly obscured by sunglasses."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_2",
+        "position": {
+          "value": {
+            "x": 0.35,
+            "y": 0.55
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Woman second from left in a turquoise T-shirt, dark jeans, black pixel-style sunglasses and decorated tied hair. Torso upright and facing the camera in a shallow squat.",
+            "arms": "Both elbows bent close together in front of the torso; open palms angled upward beside the cheeks.",
+            "legs": "Wide squat with knees bent outward and legs forming a broad diamond-like shape."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Neutral, slightly stern expression with closed lips.",
+            "gaze_direction": "Head and gaze directed toward the camera; eyes partly obscured by sunglasses."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_3",
+        "position": {
+          "value": {
+            "x": 0.65,
+            "y": 0.55
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Woman third from left in a yellow T-shirt, light blue jeans, white novelty sunglasses and twin ponytails. Torso upright and facing the camera in a shallow squat.",
+            "arms": "Both forearms raised symmetrically; open palms cradle the sides of the face, with elbows close together.",
+            "legs": "Wide squat with knees bent outward and lower legs partly cropped."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Playfully serious expression with lips gently closed.",
+            "gaze_direction": "Head and gaze directed toward the camera; eyes partly obscured by sunglasses."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      },
+      {
+        "id": "subject_4",
+        "position": {
+          "value": {
+            "x": 0.89,
+            "y": 0.55
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "pose": {
+          "value": {
+            "body": "Woman at far right in a purple graphic T-shirt, blue jeans, pink heart-shaped sunglasses and twin ponytails. Torso upright and facing the camera in a shallow squat.",
+            "arms": "Elbows bent in front of the chest, wrists close together and open palms flared outward under the cheeks.",
+            "legs": "Wide stance with both knees bent outward; outer leg partly cropped at the right edge."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        },
+        "expression": {
+          "value": {
+            "facial_expression": "Deliberately serious expression with slightly pursed lips.",
+            "gaze_direction": "Head and gaze directed toward the camera; eyes partly obscured by sunglasses."
+          },
+          "status": "inferred",
+          "source": "reference_image"
+        }
+      }
+    ]
+  }
+}
