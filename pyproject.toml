@@ -1,0 +1,15 @@
+[project]
+name = "capture-bench"
+version = "0.1.0"
+description = "A benchmark for photography guidance agents"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "litellm>=1.41.0",
+    "pydantic>=2.0",
+    "python-dotenv>=1.0.0",
+]
+
+# This is a script-driven project (run.py), not an installable package
+[tool.uv]
+package = false

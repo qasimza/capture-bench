@@ -12,9 +12,11 @@ The tasks come from [capture-bench](https://github.com/qasimza/capture-bench). T
 
 ## Setup
 
+Dependencies are managed with [uv](https://docs.astral.sh/uv/getting-started/installation/).
+
 ```bash
 git clone https://github.com/qasimza/capture-bench && cd capture-bench
-pip install -r requirements.txt
+uv sync
 ```
 
 Create a `.env` file with your API key. `run.py` loads it automatically, and it is gitignored.
@@ -26,7 +28,7 @@ ANTHROPIC_API_KEY=...
 ## Run
 
 ```bash
-python run.py --task-ids 1
+uv run run.py --task-ids 1
 ```
 
 By default, Claude Opus 5.5 (`claude-opus-5-5`) is the agent and the judge, and Claude Sonnet 5.5 (`claude-sonnet-5-5`) is the user simulator. Any model and provider that [litellm](https://docs.litellm.ai/docs/providers) supports can be used instead. It must accept images.
