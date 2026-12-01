@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 1,
+    "user_non_compliance": 0,
+    "request_vagueness": 1,
+    "environmental_control": 0,
+    "infeasible_constraints": 0,
+    "total": 2,
+    "tier": "easy",
+    "metadata": {
+      "group_size": "Two subjects.",
+      "user_non_compliance": "No non-compliance events are planned for this task.",
+      "request_vagueness": "The request gives the occasion (wedding) and the mood (romantic), but no pose or framing.",
+      "environmental_control": "The starting photo shows an empty terrace with nothing moving.",
+      "infeasible_constraints": "The ground truth requires a sky background and a forehead touch. Both are possible in the scene.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}

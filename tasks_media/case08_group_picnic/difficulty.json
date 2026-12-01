@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 2,
+    "user_non_compliance": 1,
+    "request_vagueness": 2,
+    "environmental_control": 1,
+    "infeasible_constraints": 2,
+    "total": 8,
+    "tier": "hard",
+    "metadata": {
+      "group_size": "Four subjects.",
+      "user_non_compliance": "One event is planned for this task. It is not scripted yet.",
+      "request_vagueness": "The request only asks for a nice picture, with no theme, pose or framing.",
+      "environmental_control": "The picnic spot is cluttered with camping gear: a chair, a backpack, a tent, a cooler and a lantern.",
+      "infeasible_constraints": "The shot needs a camera directly above all four people, but the photographer is one of the four. The red-and-white gingham blanket is also missing.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}

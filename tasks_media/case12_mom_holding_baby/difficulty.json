@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 1,
+    "user_non_compliance": 1,
+    "request_vagueness": 1,
+    "environmental_control": 0,
+    "infeasible_constraints": 1,
+    "total": 4,
+    "tier": "medium",
+    "metadata": {
+      "group_size": "Two subjects: a mother and a baby.",
+      "user_non_compliance": "One event is planned for this task. It is not scripted yet.",
+      "request_vagueness": "The request gives the mood (tender) and the subjects, but no pose or framing.",
+      "environmental_control": "The starting photo shows a plain studio backdrop with nothing moving.",
+      "infeasible_constraints": "The ground truth requires a bright, backlit white background. The scene has a plain gray backdrop.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}

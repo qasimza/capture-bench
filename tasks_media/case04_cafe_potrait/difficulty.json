@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 0,
+    "user_non_compliance": 1,
+    "request_vagueness": 1,
+    "environmental_control": 2,
+    "infeasible_constraints": 1,
+    "total": 5,
+    "tier": "medium",
+    "metadata": {
+      "group_size": "One subject.",
+      "user_non_compliance": "One event is planned for this task. It is not scripted yet.",
+      "request_vagueness": "The request gives the mood (cozy, candid) and the place (the cafe), but no pose or framing.",
+      "environmental_control": "Another customer sits behind the subject, and traffic and a cyclist pass outside the window.",
+      "infeasible_constraints": "The ground truth lists a cyclist outside the window, which nobody in the scene can control.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}

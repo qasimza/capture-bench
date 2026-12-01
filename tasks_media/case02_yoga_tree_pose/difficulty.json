@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 0,
+    "user_non_compliance": 0,
+    "request_vagueness": 1,
+    "environmental_control": 0,
+    "infeasible_constraints": 0,
+    "total": 1,
+    "tier": "easy",
+    "metadata": {
+      "group_size": "One subject.",
+      "user_non_compliance": "No non-compliance events are planned for this task.",
+      "request_vagueness": "The request gives the framing, the camera direction and the setting, but says only 'a yoga pose' and does not name the tree pose.",
+      "environmental_control": "The starting photo shows a plain wall and a clear floor with nothing moving.",
+      "infeasible_constraints": "Every target can be met. The wall, the floor and a yoga mat are all in the scene.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}

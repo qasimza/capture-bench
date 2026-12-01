@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 2,
+    "user_non_compliance": 2,
+    "request_vagueness": 2,
+    "environmental_control": 2,
+    "infeasible_constraints": 2,
+    "total": 10,
+    "tier": "hard",
+    "metadata": {
+      "group_size": "Four subjects.",
+      "user_non_compliance": "Two events are scripted in non_compliance.json: nc_1 in the pose phase and nc_2 in the expression phase.",
+      "request_vagueness": "The request only asks for a photo of the four of them, with no theme, pose or framing.",
+      "environmental_control": "The starting photo is a busy city sidewalk with people walking past.",
+      "infeasible_constraints": "The ground truth requires soap bubbles, novelty sunglasses and a tree-lined road. None of them are in the scene.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}

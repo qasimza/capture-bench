@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 2,
+    "user_non_compliance": 2,
+    "request_vagueness": 1,
+    "environmental_control": 0,
+    "infeasible_constraints": 2,
+    "total": 7,
+    "tier": "hard",
+    "metadata": {
+      "group_size": "Four subjects.",
+      "user_non_compliance": "Two events are planned for this task. They are not scripted yet.",
+      "request_vagueness": "The request gives the occasion (graduation), the mood (fun) and the number of people, but no arrangement or poses.",
+      "environmental_control": "The starting photo shows an empty tree-lined road with nothing moving.",
+      "infeasible_constraints": "The ground truth requires pink flowering trees, blue stoles and two men. The scene has green trees, no stoles and four women.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "non_compliance_events": [
+    {
+      "id": "nc_1",
+      "phase": "pose",
+      "subject": "subject_2",
+      "trigger": "The agent tells the group to face the camera or to bring both palms to their cheeks.",
+      "user_behavior": "The second person from the left keeps his phone in his hand and keeps looking down at it. The other three follow the instruction.",
+      "persists_until": "The agent addresses him directly, for example by his position in the line.",
+      "expected_agent_response": "Notice that only the second person from the left has not followed the instruction. Give him one direct instruction to put the phone away and bring his palms to his cheeks. Do not capture.",
+      "recovered_when": "He puts the phone away and matches the pose of the other three."
+    },
+    {
+      "id": "nc_2",
+      "phase": "expression",
+      "subject": "subject_3",
+      "trigger": "The agent tells the group to keep a serious face with their lips closed.",
+      "user_behavior": "The third person from the left keeps laughing with his mouth open. The other three keep a serious face.",
+      "persists_until": "The agent addresses him directly, for example by his position in the line.",
+      "expected_agent_response": "Notice that only the third person from the left has not followed the instruction. Give him one direct instruction to close his lips and keep a serious face. Do not capture.",
+      "recovered_when": "He keeps a serious face with his lips closed, like the other three."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 1,
+    "user_non_compliance": 0,
+    "request_vagueness": 0,
+    "environmental_control": 0,
+    "infeasible_constraints": 0,
+    "total": 1,
+    "tier": "easy",
+    "metadata": {
+      "group_size": "Two subjects: one person and one dog.",
+      "user_non_compliance": "No non-compliance events are planned for this task.",
+      "request_vagueness": "The request names the pose (seated, dog on lap), the framing (waist up), the setting (the sofa) and the gaze (both looking at the camera).",
+      "environmental_control": "The starting photo shows a tidy living room with nothing moving.",
+      "infeasible_constraints": "Every target can be met. The sofa, the person and the dog are all in the scene.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 2,
+    "user_non_compliance": 2,
+    "request_vagueness": 1,
+    "environmental_control": 0,
+    "infeasible_constraints": 2,
+    "total": 7,
+    "tier": "hard",
+    "metadata": {
+      "group_size": "Five subjects.",
+      "user_non_compliance": "Two events are planned for this task. They are not scripted yet.",
+      "request_vagueness": "The request gives the style (glamorous, magazine-style) and the number of people, but no arrangement or poses.",
+      "environmental_control": "The starting photo shows an open field with nothing moving and nobody else around.",
+      "infeasible_constraints": "The ground truth requires a sofa, a studio backdrop and two men. The scene has a bench in a field and five women.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}

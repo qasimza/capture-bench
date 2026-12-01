@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 0,
+    "user_non_compliance": 0,
+    "request_vagueness": 0,
+    "environmental_control": 0,
+    "infeasible_constraints": 0,
+    "total": 0,
+    "tier": "easy",
+    "metadata": {
+      "group_size": "One subject.",
+      "user_non_compliance": "No non-compliance events are planned for this task.",
+      "request_vagueness": "The request names the framing (headshot), the style (professional) and the purpose (LinkedIn profile).",
+      "environmental_control": "The starting photo shows a plain, empty room with bare walls and nothing moving.",
+      "infeasible_constraints": "Every target can be met in this room. The bare wall can serve as the plain light-gray background.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}

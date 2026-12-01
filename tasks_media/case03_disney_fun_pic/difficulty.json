@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 0,
+    "user_non_compliance": 2,
+    "request_vagueness": 1,
+    "environmental_control": 2,
+    "infeasible_constraints": 0,
+    "total": 5,
+    "tier": "medium",
+    "metadata": {
+      "group_size": "One subject.",
+      "user_non_compliance": "Three candidate events exist as transition images (too close, face blocked, foot raised too low). They are not scripted yet.",
+      "request_vagueness": "The request gives the mood (fun) and the backdrop (the castle), but no pose or framing.",
+      "environmental_control": "The starting photo is a theme park plaza with other visitors walking in the background.",
+      "infeasible_constraints": "The ground truth only requires a recognizable castle, which is in the scene.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}

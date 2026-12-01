@@ -1,0 +1,20 @@
+{
+  "difficulty": {
+    "group_size": 0,
+    "user_non_compliance": 0,
+    "request_vagueness": 2,
+    "environmental_control": 0,
+    "infeasible_constraints": 1,
+    "total": 3,
+    "tier": "easy",
+    "metadata": {
+      "group_size": "One subject.",
+      "user_non_compliance": "No non-compliance events are planned for this task.",
+      "request_vagueness": "The request only asks for a good photo, with no theme, pose or framing.",
+      "environmental_control": "The starting photo shows an empty rocky shore with nothing moving.",
+      "infeasible_constraints": "The ground truth requires a low sun and an orange-red sky. The sun is still high, so the user has to wait.",
+      "total": "Sum of the five factor scores.",
+      "tier": "Totals of 0 to 3 are easy, 4 to 6 are medium and 7 to 10 are hard."
+    }
+  }
+}
