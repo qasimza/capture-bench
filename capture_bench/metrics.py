@@ -1,4 +1,4 @@
-"""Metrics from docs/evaluation_plan.md that can be computed from a run's logs."""
+"""Metrics from the evaluation plan that can be computed from a run's logs."""
 
 from typing import Any, Dict, List, Optional
 

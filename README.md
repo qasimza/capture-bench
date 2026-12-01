@@ -46,7 +46,7 @@ By default, Claude Opus 5.5 (`claude-opus-5-5`) is the agent and the judge, and 
 
 The terminal shows each task's judge verdicts. The results file holds each task's full conversation, plan, verdicts and costs.
 
-After the last task, the run prints these metrics, which follow [`docs/evaluation_plan.md`](docs/evaluation_plan.md):
+After the last task, the run prints these metrics:
 
 - **Average reward and element score:** over all task attempts.
 - **Pass^k:** the percentage of tasks that passed in every trial.
