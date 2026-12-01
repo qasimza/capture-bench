@@ -28,7 +28,7 @@ ANTHROPIC_API_KEY=...
 ## Run
 
 ```bash
-uv run run.py --task-ids 1
+uv run run.py --task-ids 1 --num-trials 1
 ```
 
 By default, Claude Opus 5.5 (`claude-opus-5-5`) is the agent and the judge, and Claude Sonnet 5.5 (`claude-sonnet-5-5`) is the user simulator. Any model and provider that [litellm](https://docs.litellm.ai/docs/providers) supports can be used instead. It must accept images.
@@ -39,11 +39,19 @@ By default, Claude Opus 5.5 (`claude-opus-5-5`) is the agent and the judge, and 
 | `--user-model`, `--user-model-provider` | `claude-sonnet-5-5`, `anthropic` | The user simulator model |
 | `--judge-model`, `--judge-model-provider` | `claude-opus-5-5`, `anthropic` | The model that grades plans |
 | `--task-ids` | all tasks | Positions in `TASKS` to run, such as `0 2` |
-| `--num-trials` | `1` | Runs per task; Pass^k is reported for k up to this number |
+| `--num-trials` | `5` | Runs per task |
+| `--seed` | `0` | Seed for the task order within each trial |
 | `--max-concurrency` | `1` | Number of tasks to run in parallel |
 | `--log-dir` | `results` | Where result files are saved |
 
 The terminal shows each task's judge verdicts. The results file holds each task's full conversation, plan, verdicts and costs.
+
+After the last task, the run prints these metrics, which follow [`docs/evaluation_plan.md`](docs/evaluation_plan.md):
+
+- **Average reward and element score:** over all task attempts.
+- **Pass^k:** the percentage of tasks that passed in every trial.
+- **Response conciseness:** the average number of words per agent message to the user. 10 to 20 is ideal.
+- **Agent cost per task:** the agent model's cost, averaged over all attempts and over successful attempts only. The user simulator and judge costs are not included.
 
 ## Tasks
 
@@ -68,7 +76,8 @@ Local images are sent to the models inline as base64, so each one must be under 
 
 | File | Contents |
 | --- | --- |
-| [`run.py`](run.py) | Command line interface, parallel runs and metrics |
+| [`run.py`](run.py) | Command line interface and parallel runs |
+| [`capture_bench/metrics.py`](capture_bench/metrics.py) | Metrics computed from a run's logs |
 | [`capture_bench/rollout.py`](capture_bench/rollout.py) | The agent loop for one task |
 | [`capture_bench/user.py`](capture_bench/user.py) | The LLM user simulator |
 | [`capture_bench/judge.py`](capture_bench/judge.py) | The LLM judge |

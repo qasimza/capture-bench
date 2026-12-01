@@ -5,6 +5,7 @@ from typing import Any, Dict, List, Optional
 from litellm import completion
 
 from capture_bench.judge import judge_plan
+from capture_bench.metrics import response_conciseness
 from capture_bench.tools import SUBMIT_PLAN, SUBMIT_PLAN_TOOL
 from capture_bench.types import ElementVerdict, JudgeResult, Task
 from capture_bench.user import UserSimulator, image_parts
@@ -84,6 +85,7 @@ def run_rollout(
             "judge": result.model_dump(),
             "agent_cost": agent_cost,
             "user_cost": user.total_cost,
+            "response_conciseness": response_conciseness(messages),
         },
         # Log image paths instead of the inlined base64 data
         "traj": [
